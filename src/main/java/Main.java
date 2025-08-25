@@ -1,13 +1,12 @@
-import square.Circle;
-import square.Rectangle;
+import square.Triangle;
 
 public class Main {
     public static void main(String[] args) {
-        Circle circle = new Circle("круг", 20);
-        System.out.println("Площадь круга " + circle.square());
-        System.out.println();
+        Triangle triangle = new Triangle("red", 10, 10);
+        System.out.println("цвет " + triangle.getColor());
+        System.out.println("площадь равна " + triangle.getArea());
+        System.out.println("периметр равен " + triangle.getPerimeter());
 
-        Rectangle rectangle = new Rectangle(10, 20);
-        System.out.println("Площадь прямоугольника " + rectangle.square());
+
     }
 }

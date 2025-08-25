@@ -1,22 +1,15 @@
 package square;
- abstract class Shape {
-    private String name;
 
-    public Shape(String name) {
-        this.name = name;
+abstract class Shape {
+    protected String color;
+
+    public Shape(String color) {
+        this.color = color;
     }
 
-    public String getName() {
-        return name;
-    }
+    abstract double getArea();
 
-    abstract double  square();
+    abstract double getPerimeter();
+
+    abstract String getColor();
 }
-
-
-/*
-Создайте базовый класс square.Shape, представляющий геометрическую фигуру, с полем для имени фигуры и
-методом для расчета площади. Затем создайте подклассы, представляющие разные геометрические фигуры
- (например, Circle, Rectangle) с методами для переопределения расчета площади.
- Создайте объекты этих подклассов и выведите их площади.
- */
